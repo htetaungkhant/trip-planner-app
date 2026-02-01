@@ -2,9 +2,11 @@
 
 A mobile travel planning app built with React Native and Expo, designed to help users plan trips, discover attractions, and save favorite places.
 
-## Screenshots
+## Design
 
-_Based on Figma designs featuring splash, login, home, trip planning, and saved screens._
+📐 **Figma**: [Travel Plan - Htet Aung Khant](https://www.figma.com/design/IjWmKjeGrU1pHv0RkXFmVT/Travel-Plan--Htet-Aung-Khant-?m=auto&t=PSHGHi3i2KDyWWQh-6)
+
+_Features splash, login, home, trip planning, and saved screens._
 
 ---
 
